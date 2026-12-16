@@ -42,7 +42,7 @@ $this->section('content');
                         <path id="sealCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"></path>
                     </defs>
                     <text>
-                        <textPath href="#sealCircle" startOffset="0%">NICKY COLLECTIONS · BY NIMZANA · </textPath>
+                        <textPath href="#sealCircle" startOffset="0%">NICKY COLLECTIONS · BY NISRINA · </textPath>
                     </text>
                 </svg>
                 <span class="hero__seal-mark">N</span>
