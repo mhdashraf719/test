@@ -1244,6 +1244,9 @@ body.nav-open { overflow: hidden; }
     font-size: 12px; color: rgba(255, 255, 255, .5);
 }
 
+.site-footer__credit { color: rgba(255, 255, 255, .62); text-decoration: none; transition: color .2s ease; }
+.site-footer__credit:hover, .site-footer__credit:focus-visible { color: #e8c98a; }
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1120px) {

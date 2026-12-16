@@ -159,6 +159,7 @@ $categories      = $store->categories;
         </div>
         <div class="container site-footer__bottom">
             <span>© <?= date('Y') ?> <?= esc($store->brand . ' ' . $store->byline) ?>. All rights reserved.</span>
+            <a class="site-footer__credit" href="https://unizone.lk" target="_blank" rel="noopener" aria-label="Developed with love by Unizone">Developed with <span aria-hidden="true">♥</span> by Unizone</a>
             <span>Prices in <?= esc($store->currencyCode) ?>.</span>
         </div>
     </footer>
